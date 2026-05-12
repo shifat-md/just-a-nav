@@ -1,0 +1,21 @@
+#nav{
+    background-color: palevioletred;
+}
+ul{
+    list-style: none;
+}
+.divide{
+    display: flex;
+}
+.navs ul{
+    display:flex;
+    gap:100px;
+    color:black;
+}
+.navs ul a{
+    color:black;
+}
+dl, ol, ul {
+    margin-top: 10px;
+    margin-bottom: 1rem;
+}
